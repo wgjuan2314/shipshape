@@ -81,16 +81,28 @@ async function getGitInfo(cwd) {
   const changedFiles = status.stdout
     .split('\n')
     .filter(Boolean)
-    .map((line) => ({
-      status: line.slice(0, 2).trim() || 'modified',
-      path: line.slice(3),
-    }))
+    .map(parseStatusLine)
 
   return {
     isGitRepo: true,
     branch: branch.stdout || null,
     changedFiles,
     risks: getRiskyPatterns(changedFiles),
+  }
+}
+
+function parseStatusLine(line) {
+  const match = line.match(/^(\?\?|[ MADRCU?!]{1,2})\s+(.+)$/)
+  if (!match) {
+    return {
+      status: 'modified',
+      path: line.trim(),
+    }
+  }
+
+  return {
+    status: match[1].trim() || 'modified',
+    path: match[2],
   }
 }
 

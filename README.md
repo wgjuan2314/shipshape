@@ -1,5 +1,8 @@
 # Shipshape
 
+[![CI](https://github.com/wgjuan2314/shipshape/actions/workflows/ci.yml/badge.svg)](https://github.com/wgjuan2314/shipshape/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 > A friendly handoff inspector for AI coding agents.
 
 Claude Code says done. Codex says done. Cursor says done.

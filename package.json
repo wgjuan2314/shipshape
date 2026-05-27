@@ -3,6 +3,14 @@
   "version": "0.1.0",
   "description": "A friendly handoff inspector for AI coding agents.",
   "type": "module",
+  "homepage": "https://github.com/wgjuan2314/shipshape#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wgjuan2314/shipshape.git"
+  },
+  "bugs": {
+    "url": "https://github.com/wgjuan2314/shipshape/issues"
+  },
   "bin": {
     "shipshape": "./bin/shipshape.js"
   },
@@ -16,7 +24,8 @@
     "claude-code",
     "codex",
     "cli",
-    "qa"
+    "qa",
+    "developer-tools"
   ],
   "author": "wgjuan2314",
   "license": "MIT",
