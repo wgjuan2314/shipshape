@@ -1,0 +1,26 @@
+{
+  "name": "shipshape",
+  "version": "0.1.0",
+  "description": "A friendly handoff inspector for AI coding agents.",
+  "type": "module",
+  "bin": {
+    "shipshape": "./bin/shipshape.js"
+  },
+  "scripts": {
+    "start": "node ./bin/shipshape.js",
+    "lint": "node --check ./bin/shipshape.js && node --check ./src/main.js && node --check ./src/checks.js && node --check ./src/report.js",
+    "smoke": "node ./bin/shipshape.js --cwd . --format text"
+  },
+  "keywords": [
+    "ai-coding",
+    "claude-code",
+    "codex",
+    "cli",
+    "qa"
+  ],
+  "author": "wgjuan2314",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
